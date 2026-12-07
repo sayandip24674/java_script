@@ -10,3 +10,5 @@ let myObj = {
     age: 23,
 }
 console.log(myObj)
+
+// Stack -> Primitive  and  Heap -> Non Prin=mitive
