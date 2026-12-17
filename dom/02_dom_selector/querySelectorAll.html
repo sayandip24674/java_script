@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>querySelectorAll</title>
+</head>
+<body>
+    <p class="text">HTML</p>
+    <p class="text">CSS</p>
+    <p class="text">JS</p>
+
+    <script>
+        let result = document.querySelectorAll(".text");
+
+        console.log(result);
+        console.log(result[0].innerText);
+        console.log(result[1].innerText);
+        console.log(result[2].innerText);
+    </script>
+</body>
+</html>

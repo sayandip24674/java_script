@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>textContent</title>
+</head>
+<body>
+    <div id="container">
+            <h1>Hello World</h1>
+            <p>Learning JS DOM</p>
+
+            <p style="display: none;">This is hidden</p>
+    </div>
+
+    <script>
+        let result=document.getElementById("container");
+
+        console.log("innerText: ",result.innerText);
+        console.log("textContent: ",result.textContent);
+    </script>
+</body>
+</html>

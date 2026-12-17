@@ -1,0 +1,23 @@
+
+// querySelector() sirf first matching element return karta hai.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>querySelector</title>
+</head>
+<body>
+    <h1 id="title">Hello</h1>
+    <p class="info">Learning DOM</p>
+
+    <script>
+        let a=document.querySelector('#title');
+        let b=document.querySelector('.info');
+
+        console.log(a.innerText);
+        console.log(b.innerText);
+    </script>
+</body>
+</html>
