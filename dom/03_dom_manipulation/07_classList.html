@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>classList</title>
+
+<style>
+    .title{
+        color: red;
+        background-color: yellow;
+    }
+
+    .big{
+        font-size: 40px;
+    }
+</style>
+
+</head>
+<body>
+    <h1 id="heading">Hello World</h1>
+
+    <script>
+            let result = document.getElementById("heading");
+
+            // add class
+            result.classList.add("title");
+
+            // add another class
+            result.classList.add("big");
+
+            console.log(result.classList);
+
+
+            // Remove class
+            result.classList.remove("big");
+
+            // check class 
+            console.log(result.classList.contains("title"));
+
+            // Toggle class
+            result.classList.toggle("big");
+
+
+    </script>
+</body>
+</html>

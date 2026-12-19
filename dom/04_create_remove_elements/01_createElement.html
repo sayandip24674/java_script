@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>createElement</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Hello World</h1>
+    </div>
+
+    <script>
+        let result = document.createElement("p");
+
+        result.innerText = "Learning JS DOM";
+
+        document.getElementById("container").appendChild(result);
+    </script>
+</body>
+</html>
