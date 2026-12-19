@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>parentElement</title>
+</head>
+<body>
+
+    <div id="parent">
+        <h1>JavaScript</h1>
+        <p id="child">Learning DOM</p>
+    </div>
+
+    <script>
+        let child = document.getElementById("child");
+
+        console.log(child.parentElement);
+        console.log(child.parentElement.tagName);
+    </script>
+
+</body>
+</html>

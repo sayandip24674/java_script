@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>previousElementSibling</title>
+</head>
+<body>
+
+    <div id="parent">
+        <h1>JavaScript</h1>
+        <p id="second">Learning DOM</p>
+        <h2>DOM Traversal</h2>
+    </div>
+
+    <script>
+        let second = document.getElementById("second");
+
+        console.log(second.previousElementSibling);
+        console.log(second.previousElementSibling.tagName);
+    </script>
+
+</body>
+</html>

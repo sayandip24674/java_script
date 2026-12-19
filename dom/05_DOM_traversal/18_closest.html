@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>closest</title>
+</head>
+<body>
+
+    <div class="grandparent">
+        <div class="parent">
+            <p id="child">Learning DOM</p>
+        </div>
+    </div>
+
+    <script>
+        let child = document.getElementById("child");
+
+        console.log(child.closest(".parent"));
+        console.log(child.closest(".grandparent"));
+    </script>
+
+</body>
+</html>

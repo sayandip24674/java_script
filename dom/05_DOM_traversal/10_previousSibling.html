@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>previousSibling</title>
+</head>
+<body>
+
+    <div id="parent">
+        <h1>JavaScript</h1>
+        <p id="second">Learning DOM</p>
+    </div>
+
+    <script>
+        let second = document.getElementById("second");
+
+        console.log(second.previousSibling);
+        console.log(second.previousSibling.nodeName);
+    </script>
+
+</body>
+</html>
