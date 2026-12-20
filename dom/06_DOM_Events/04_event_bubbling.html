@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event_bubbling</title>
+    <style>
+
+
+        #parent {
+            background-color: lightblue;
+            padding: 40px;
+        }
+        #child {
+            background-color: orange;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        Parent
+        <div id="child">
+            Child
+        </div>
+    </div>
+
+    <script>
+        const parent=document.querySelector("#parent");
+        const child=document.querySelector("#child");
+
+        parent.addEventListener("click", function(){
+            console.log("Parent Clickced");
+        });
+
+        child.addEventListener("click", function(){
+            console.log("child Clickced");
+        });
+
+
+    </script>
+</body>
+</html>

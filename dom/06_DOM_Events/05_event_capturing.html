@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Event Capturing</title>
+    <style>
+        #parent {
+            background-color: lightblue;
+            padding: 40px;
+        }
+
+        #child {
+            background-color: orange;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="parent">
+        Parent
+
+        <div id="child">
+            Child
+        </div>
+
+    </div>
+
+    <script>
+
+        const parent = document.querySelector("#parent");
+        const child = document.querySelector("#child");
+
+        parent.addEventListener("click", function() {
+            console.log("Parent Clicked");
+        }, true);
+
+        child.addEventListener("click", function() {
+            console.log("Child Clicked");
+        }, true);
+
+    </script>
+
+</body>
+</html>

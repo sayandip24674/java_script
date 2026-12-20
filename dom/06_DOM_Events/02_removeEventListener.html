@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>removeEventListener</title>
+</head>
+<body>
+    <button id="btn">Click Me</button>
+    <button id="remove">Remove Event</button>
+
+    <script>
+        const btn = document.querySelector("#btn");
+        const remove = document.querySelector("#remove");
+
+        function showMessage(){
+            alert("Button Clicked !");
+        }
+
+        btn.addEventListener("click", showMessage);
+
+        remove.addEventListener("click", function(){
+            btn.removeEventListener("Click",showMessage);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stopPropagation</title>
+
+    <style>
+        body {
+            background-color: #212121;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        #parent {
+            background-color: lightblue;
+            color: black;
+            padding: 40px;
+            margin: 30px;
+        }
+
+        #child {
+            background-color: orange;
+            padding: 20px;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>stopPropagation Example</h2>
+
+    <div id="parent">
+
+        Parent
+
+        <div id="child">
+            Child (Click Me)
+        </div>
+
+    </div>
+
+    <script>
+
+        const parent = document.querySelector("#parent");
+        const child = document.querySelector("#child");
+
+        parent.addEventListener("click", function() {
+
+            console.log("Parent Clicked");
+
+        });
+
+        child.addEventListener("click", function(event) {
+
+            event.stopPropagation();
+
+            console.log("Child Clicked");
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event_object</title>
+</head>
+<body>
+    <h2>JavaScript Event Object</h2>
+
+    <input type="text" id="input" placeholder="Press any key">
+
+    <script>
+
+        const input = document.querySelector("#input");
+
+        input.addEventListener("keydown", function(event) {
+
+            console.log("Key:", event.key);
+
+            console.log("Code:", event.code);
+
+            console.log("Event Type:", event.type);
+
+        });
+
+    </script>
+
+</body>
+</html>

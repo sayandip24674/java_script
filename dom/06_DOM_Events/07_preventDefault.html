@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>preventDefault</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #212121;
+            color: white;
+            padding: 30px;
+        }
+
+        a {
+            color: orange;
+            font-size: 20px;
+        }
+
+        #result {
+            color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>preventDefault Example</h2>
+
+    <p>Click the link below:</p>
+
+    <a href="https://www.google.com" id="link">
+        Visit Google
+    </a>
+
+    <h3 id="result">Waiting for click...</h3>
+
+    <script>
+
+        const link = document.querySelector("#link");
+        const result = document.querySelector("#result");
+
+        link.addEventListener("click", function(event) {
+
+            event.preventDefault();
+
+            console.log("Default action prevented!");
+
+            result.innerText = "Google navigation prevented!";
+
+        });
+
+    </script>
+
+</body>
+</html>
