@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form id="myForm">
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script>
+        const form = document.querySelector("#myForm");
+        const username = document.querySelector("#username");
+        const result = document.querySelector("#result");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if(username.value.trim() === "") {
+                result.textContent = "Please enter your name";
+            }
+            else if(username.value.trim().length < 3) {
+                result.textContent = "Name must contain at least 3 characters";
+            }
+            else {
+                result.textContent = "Registration Successful!";
+            }
+
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Content Changer</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        #box {
+            background: #eeeeee;
+            padding: 25px;
+            margin: 25px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>DOM Content Changer</h2>
+
+    <div id="box">
+        <h3>Hello JavaScript</h3>
+        <p>This is a paragraph.</p>
+    </div>
+
+    <button id="html">innerHTML</button>
+    <button id="text">innerText</button>
+    <button id="content">textContent</button>
+    <button id="reset">Reset</button>
+
+    <script>
+
+        const box = document.querySelector("#box");
+
+        const html = document.querySelector("#html");
+        const text = document.querySelector("#text");
+        const content = document.querySelector("#content");
+        const reset = document.querySelector("#reset");
+
+        html.addEventListener("click", function() {
+            box.innerHTML = "<h2>Welcome!</h2><p>HTML content added.</p>";
+        });
+
+        text.addEventListener("click", function() {
+            box.innerText = "This is innerText";
+        });
+
+        content.addEventListener("click", function() {
+            box.textContent = "This is textContent";
+        });
+
+        reset.addEventListener("click", function() {
+            box.innerHTML = "<h3>Hello JavaScript</h3><p>This is a paragraph.</p>";
+        });
+
+    </script>
+
+</body>
+</html>

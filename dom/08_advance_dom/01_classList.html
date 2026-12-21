@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ClassList Project</title>
+
+    <style>
+        body {
+            background: #105051;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 30px;
+            width: 250px;
+            margin: 30px auto;
+            border-radius: 15px;
+        }
+
+        .dark {
+            background: #222;
+            color: rgb(235, 223, 223);
+        }
+
+        .large {
+            font-size: 25px;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .online {
+            border: 3px solid green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>My Profile Card</h2>
+
+    <div id="card" class="card">
+        <h2>Sayandip</h2>
+        <p>JavaScript Developer</p>
+    </div>
+
+    <button id="theme">Change Theme</button>
+    <button id="size">Change Size</button>
+    <button id="hide">Hide Card</button>
+    <button id="status">Online Status</button>
+
+    <script>
+
+        const card = document.querySelector("#card");
+
+        const theme = document.querySelector("#theme");
+        const size = document.querySelector("#size");
+        const hide = document.querySelector("#hide");
+        const status = document.querySelector("#status");
+
+        theme.addEventListener("click", function() {
+            card.classList.toggle("dark");
+        });
+
+        size.addEventListener("click", function() {
+            card.classList.toggle("large");
+        });
+
+        hide.addEventListener("click", function() {
+            card.classList.toggle("hidden");
+        });
+
+        status.addEventListener("click", function() {
+            card.classList.toggle("online");
+        });
+
+        console.log(card.classList.contains("card"));
+
+    </script>
+
+</body>
+</html>

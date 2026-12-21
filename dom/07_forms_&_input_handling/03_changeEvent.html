@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>changeEvent</title>
+</head>
+<body>
+    <h2>Enter Your Name</h2>
+
+    <input type="text", id="username", placeholder="Enter your name">
+    <h3 id="result"></h3>
+
+    <script>
+        const username=document.querySelector("#username");
+        const result=document.querySelector("#result");
+
+        username.addEventListener("change", function(){
+            result.textContent="Your name is: "+ username.value;
+        });
+    </script>
+</body>
+</html>

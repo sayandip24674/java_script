@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Matches Method</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .box {
+            background-color: lightblue;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .active {
+            border: 3px solid green;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>matches() Demo</h2>
+
+    <div class="box active" id="box1">Box 1</div>
+    <div class="box" id="box2">Box 2</div>
+
+    <button id="check">Check Elements</button>
+
+    <p id="result"></p>
+
+    <script>
+        const box1 = document.querySelector("#box1");
+        const box2 = document.querySelector("#box2");
+        const result = document.querySelector("#result");
+
+        document.querySelector("#check").addEventListener("click", function() {
+
+            const first = box1.matches(".active");
+            const second = box2.matches(".active");
+
+            result.textContent = 
+                "Box 1: " + first + " | Box 2: " + second;
+
+        });
+    </script>
+
+</body>
+</html>

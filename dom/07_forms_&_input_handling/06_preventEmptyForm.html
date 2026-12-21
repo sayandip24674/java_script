@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Prevent Empty Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form id="myForm">
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script>
+        const form = document.querySelector("#myForm");
+        const username = document.querySelector("#username");
+        const result = document.querySelector("#result");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if(username.value.trim() === "") {
+
+                result.textContent = "Please enter your name";
+
+            }
+            else {
+
+                result.textContent = "Form Submitted Successfully!";
+
+            }
+
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Changer</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        #box {
+            background: #2563eb;
+            color: white;
+            padding: 30px;
+            border-radius: 5px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Style Changer</h2>
+
+    <div id="box">
+        <h2>Hello JavaScript!</h2>
+        <p>Dynamic CSS Demo</p>
+        <h2 id="fontValue">20px</h2>
+    </div>
+
+    <h3>Change background</h3>
+
+    <button id="blue">Blue</button>
+    <button id="green">Green</button>
+    <button id="red">Red</button>
+    <button id="purple">Purple</button>
+
+    <h3>Font size</h3>
+
+    <button id="decrease">−</button>
+    <span id="size">20px</span>
+    <button id="increase">+</button>
+
+    <h3>Rounded corners</h3>
+
+    <button id="radius">Enable</button>
+
+    <br><br>
+
+    <button id="reset">Reset Styles</button>
+
+    <script>
+
+        const box = document.querySelector("#box");
+
+        const blue = document.querySelector("#blue");
+        const green = document.querySelector("#green");
+        const red = document.querySelector("#red");
+        const purple = document.querySelector("#purple");
+
+        const decrease = document.querySelector("#decrease");
+        const increase = document.querySelector("#increase");
+
+        const size = document.querySelector("#size");
+        const fontValue = document.querySelector("#fontValue");
+
+        const radius = document.querySelector("#radius");
+        const reset = document.querySelector("#reset");
+
+        let fontSize = 20;
+        let rounded = false;
+
+        blue.addEventListener("click", function() {
+            box.style.backgroundColor = "#2563eb";
+        });
+
+        green.addEventListener("click", function() {
+            box.style.backgroundColor = "#16a34a";
+        });
+
+        red.addEventListener("click", function() {
+            box.style.backgroundColor = "#dc2626";
+        });
+
+        purple.addEventListener("click", function() {
+            box.style.backgroundColor = "#9333ea";
+        });
+
+        increase.addEventListener("click", function() {
+
+            fontSize += 2;
+
+            box.style.fontSize = fontSize + "px";
+
+            size.textContent = fontSize + "px";
+            fontValue.textContent = fontSize + "px";
+
+        });
+
+        decrease.addEventListener("click", function() {
+
+            fontSize -= 2;
+
+            box.style.fontSize = fontSize + "px";
+
+            size.textContent = fontSize + "px";
+            fontValue.textContent = fontSize + "px";
+
+        });
+
+        radius.addEventListener("click", function() {
+
+            rounded = !rounded;
+
+            if(rounded) {
+                box.style.borderRadius = "30px";
+                radius.textContent = "Disable";
+            }
+            else {
+                box.style.borderRadius = "5px";
+                radius.textContent = "Enable";
+            }
+
+        });
+
+        reset.addEventListener("click", function() {
+
+            box.style.backgroundColor = "#2563eb";
+            box.style.fontSize = "16px";
+            box.style.borderRadius = "5px";
+
+            fontSize = 20;
+            rounded = false;
+
+            size.textContent = "20px";
+            fontValue.textContent = "20px";
+
+            radius.textContent = "Enable";
+
+        });
+
+    </script>
+
+</body>
+</html>

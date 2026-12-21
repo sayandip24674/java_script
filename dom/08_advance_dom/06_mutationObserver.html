@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mutation Observer</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        #box {
+            background-color: lightblue;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Mutation Observer Demo</h2>
+
+    <div id="box">
+        <p>Original Content</p>
+    </div>
+
+    <button id="add">Add Element</button>
+    <button id="change">Change Text</button>
+
+    <p id="result">Waiting for changes...</p>
+
+    <script>
+        const box = document.querySelector("#box");
+        const result = document.querySelector("#result");
+
+        const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+                result.textContent = "DOM has been changed!";
+            });
+        });
+
+        observer.observe(box, {
+            childList: true,
+            subtree: true,
+            characterData: true
+        });
+
+        document.querySelector("#add").addEventListener("click", function() {
+            const p = document.createElement("p");
+            p.textContent = "New Element Added!";
+            box.appendChild(p);
+        });
+
+        document.querySelector("#change").addEventListener("click", function() {
+            box.querySelector("p").textContent = "Text has been changed!";
+        });
+    </script>
+
+</body>
+</html>

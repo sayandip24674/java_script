@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formSubmit</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+
+    <form id="myForm">
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script>
+        
+        const form=document.querySelector("#myForm");
+        const username=document.querySelector("#username");
+        const result=document.querySelector("#result");
+
+        form.addEventListener("submit", function(event){
+            event.preventDefault();
+            result.textContent="Welcom "+ username.value;
+        });
+    </script>
+</body>
+</html>
